@@ -27,7 +27,7 @@ const MENU = {
 };
 
 const PROFIL = {
-  user: { nama: "Rizky Pratama", inisial: "RP", peran: "Pengguna Umum" },
+  user: { nama: "Arzu Jombang", inisial: "RP", peran: "Pengguna Umum" },
   admin: { nama: "Admin Sistem", inisial: "AD", peran: "Administrator" },
 };
 
